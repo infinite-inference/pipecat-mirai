@@ -1,12 +1,13 @@
 # pipecat-mirai
 
 [Mirai](https://miraiminds.co) for [Pipecat](https://github.com/pipecat-ai/pipecat)
-voice agents: natural voices in Hindi, Hinglish, Gujarati, English, Tamil and
-Telugu, and speech-to-text in ten Indian languages.
+voice agents: natural voices and speech-to-text in ten Indian languages: Hindi
+(and Hinglish), English, Gujarati, Marathi, Punjabi, Bengali, Tamil, Telugu,
+Kannada and Malayalam.
 
 Part of [Voice Infra](https://voice.miraiminds.co): AI calling agents and speech APIs for India ([pricing](https://voice.miraiminds.co/pricing), [docs](https://docs.miraiminds.co/v2/pipecat)).
 
-Each language's API on one page, with code: text to speech in [Hindi](https://voice.miraiminds.co/developers/hindi-text-to-speech-api), [Gujarati](https://voice.miraiminds.co/developers/gujarati-text-to-speech-api), [Indian English](https://voice.miraiminds.co/developers/indian-english-text-to-speech-api), [Tamil](https://voice.miraiminds.co/developers/tamil-text-to-speech-api) and [Telugu](https://voice.miraiminds.co/developers/telugu-text-to-speech-api); speech to text in [Hindi](https://voice.miraiminds.co/developers/hindi-speech-to-text-api), [Gujarati](https://voice.miraiminds.co/developers/gujarati-speech-to-text-api), [Marathi](https://voice.miraiminds.co/developers/marathi-speech-to-text-api), [Punjabi](https://voice.miraiminds.co/developers/punjabi-speech-to-text-api), [Bengali](https://voice.miraiminds.co/developers/bengali-speech-to-text-api) and [the rest](https://voice.miraiminds.co/developers).
+Each language's API on one page, with code: text to speech in [Hindi](https://voice.miraiminds.co/developers/hindi-text-to-speech-api), [Gujarati](https://voice.miraiminds.co/developers/gujarati-text-to-speech-api), [Indian English](https://voice.miraiminds.co/developers/indian-english-text-to-speech-api), [Tamil](https://voice.miraiminds.co/developers/tamil-text-to-speech-api), [Telugu](https://voice.miraiminds.co/developers/telugu-text-to-speech-api) and [the rest](https://voice.miraiminds.co/developers); speech to text in [Hindi](https://voice.miraiminds.co/developers/hindi-speech-to-text-api), [Gujarati](https://voice.miraiminds.co/developers/gujarati-speech-to-text-api), [Marathi](https://voice.miraiminds.co/developers/marathi-speech-to-text-api), [Punjabi](https://voice.miraiminds.co/developers/punjabi-speech-to-text-api), [Bengali](https://voice.miraiminds.co/developers/bengali-speech-to-text-api) and [the rest](https://voice.miraiminds.co/developers).
 
 - **`MiraiTTSService`**: Mirai's voices in your Pipecat pipeline. One service,
   defaults that hold up under load: it streams over one WebSocket per call from
@@ -61,6 +62,9 @@ production (10 calls starting at once, interruptions, a busy event loop).
 | `sameer` | male |
 | `munshi` | male |
 | `tanvi` | female |
+
+`ankit`, `anjali` and `ami` speak all ten languages. The other voices speak some
+of them: see [who speaks what](https://docs.miraiminds.co/v2/tts-languages).
 
 A custom voice you made in the console works too: pass its id (`cv_…`) as the
 voice. [Hear every voice](https://docs.miraiminds.co/v2/voices) before you pick.

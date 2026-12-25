@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "pipecat-mirai"
 version = "0.6.4"
-description = "Mirai text-to-speech, speech-to-text and Realtime API for Pipecat voice agents in Hindi, Hinglish, Gujarati and other Indian languages"
+description = "Mirai text-to-speech, speech-to-text and Realtime API for Pipecat voice agents in ten Indian languages: Hindi, English, Gujarati, Marathi, Punjabi, Bengali, Tamil, Telugu, Kannada and Malayalam"
 readme = "README.md"
 license = "BSD-2-Clause"
 license-files = ["LICENSE"]
